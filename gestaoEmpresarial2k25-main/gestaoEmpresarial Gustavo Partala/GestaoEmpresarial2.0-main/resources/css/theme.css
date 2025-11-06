@@ -1,0 +1,46 @@
+/* Paleta & tokens (Bootstrap 5.3+ aceita CSS vars) */
+:root {
+    --bs-primary: #4f46e5; /* Indigo 600 */
+    --bs-primary-rgb: 79, 70, 229;
+    --bs-body-bg: #f6f7fb;
+    --bs-body-color: #0f172a; /* slate-900 */
+    --bs-secondary: #64748b; /* slate-500 */
+    --bs-secondary-rgb: 100, 116, 139;
+    --bs-border-radius: 0.6rem;
+    --bs-border-radius-lg: 1rem;
+    --bs-box-shadow: 0 10px 30px rgba(2, 6, 23, 0.08);
+}
+
+/* Utilidades visuais */
+.glass-card {
+    background: #ffffffcc;
+    backdrop-filter: blur(6px);
+    box-shadow: var(--bs-box-shadow);
+    border: 1px solid rgba(2, 6, 23, 0.06);
+    border-radius: var(--bs-border-radius-lg);
+}
+
+.brand-gradient {
+    background: linear-gradient(
+        135deg,
+        rgba(var(--bs-primary-rgb), 0.16) 0%,
+        rgba(99, 102, 241, 0.08) 100%
+    );
+}
+
+.form-xl {
+    max-width: 880px;
+}
+
+/* Estado “carregando CEP” no input-group */
+.input-loading .spinner-border {
+    --bs-spinner-width: 1rem;
+    --bs-spinner-height: 1rem;
+    --bs-spinner-border-width: 0.15em;
+}
+
+/* Floating labels ficam mais legíveis com padding leve */
+.form-floating > .form-control,
+.form-floating > .form-select {
+    padding: 1rem 0.9rem;
+}
